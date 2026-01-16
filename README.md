@@ -1,2 +1,0 @@
-# bigdatacorp
-Desenho Sistema
